@@ -1,0 +1,37 @@
+body {
+  font-family: var(--font-main);
+  background: var(--color-bg);
+  color: var(--color-text-main);
+  line-height: 1.6;
+  margin-top: 0;
+}
+
+ul {
+  text-decoration: none;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+h1 {
+  font-size: var(--fs-h1);
+  margin: 0;
+}
+h2 {
+  font-size: var(--fs-h2);
+  margin: 0;
+}
+h3 {
+  font-size: var(--fs-h3);
+  margin: 0;
+}
+p {
+  font-size: var(--fs-body);
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

@@ -1,0 +1,17 @@
+:root {
+  --color-bg: #2b2b2b;
+  --color-surface: #1c1c22;
+  --color-primary: #bfaff2;
+  --color-secondary: #f8d57e;
+  --color-text-main: #ffffff;
+  --color-text-muted: #9ca3af;
+
+  --font-main: 'Inter', sans-serif;
+
+  --fs-h1: 48px;
+  --fs-h2: 60px;
+  --fs-body: 16px;
+  --fs-small: 14px;
+
+  --radius-md: 12px;
+}
